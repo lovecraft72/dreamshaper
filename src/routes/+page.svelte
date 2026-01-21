@@ -103,7 +103,7 @@
   });
 
   function resize() {
-    let scaleFactor = 1;
+    let scaleFactor = 1.0;
     if (imgWidth > imgHeight) {
       let currentImageWidth = (imgWidth * hardCanvasHeight) / imgHeight;
       if (innerHeight > innerWidth)
