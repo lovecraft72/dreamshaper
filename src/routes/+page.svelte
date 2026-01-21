@@ -106,7 +106,9 @@
     let scaleFactor = 1;
     if (imgWidth > imgHeight) {
       let currentImageWidth = (imgWidth * hardCanvasHeight) / imgHeight;
-      scaleFactor = (innerWidth / currentImageWidth) * 0.85;
+      if (innerHeight > innerWidth)
+        scaleFactor = (innerWidth / currentImageWidth) * 0.85;
+      else scaleFactor = (innerWidth / currentImageWidth) * 0.45;
     } else {
       scaleFactor = (innerHeight / hardCanvasHeight) * 0.65;
       if (innerHeight > innerWidth) scaleFactor *= 0.85;
